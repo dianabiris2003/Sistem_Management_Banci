@@ -1,0 +1,23 @@
+# depslib dependency file v1.0
+1714816857 source:c:\facultate c\pp proiect c\sistem_management_banci\main.c
+	"fileIO.h"
+	"menuFunc.h"
+
+1713550536 source:c:\facultate c\pp proiect c\sistem_management_banci\fileio.c
+	"fileIO.h"
+	"menuFunc.h"
+
+1714816779 c:\facultate c\pp proiect c\sistem_management_banci\fileio.h
+	"menuFunc.h"
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<time.h>
+
+1713719577 source:c:\facultate c\pp proiect c\sistem_management_banci\menufunc.c
+	"menuFunc.h"
+	"FileIO.h"
+	<time.h>
+
+1713719577 c:\facultate c\pp proiect c\sistem_management_banci\menufunc.h
+
